@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Answer Sheet Forms – A5, C1, C2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;700&family=Tiro+Devanagari+Marathi&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bar">
+ <b>Answer Sheet Forms</b>
+ <button id="bEdit" class="on">✏️ Edit</button>
+ <button id="bPrev">👁 Preview</button>
+ <button id="bPrint" class="pr">🖨 Print</button>
+ <span class="sp"></span>
+ <button id="bAbout">ℹ About</button>
+ <button id="bGreen">Print changes in green: OFF</button>
+ <button id="bFill">A5 course: fill all</button>
+ <button id="bClear">A5 course: clear all</button>
+ <button id="bReset">Reset</button>
+</div>
+<main id="intro">
+ <div class="shell glass">
+  <header class="hero">
+   <div>
+    <h1>उत्तरपत्रिका फॉर्म्स</h1>
+    <p>कवि कुलगुरू कालिदास संस्कृत विश्वविद्यालय, रामटेक. A5, C1 आणि C2 एकाच ठिकाणी भरा, तपासा आणि प्रिंट करा.</p>
+   </div>
+   <button class="go" id="bStart">सुरू करा</button>
+  </header>
+
+  <div class="cols">
+   <section class="panel glass">
+    <h2>तीन फॉर्म्स</h2>
+    <div class="forms">
+     <div class="form"><b>A5</b><div><strong>जमा पत्र</strong><span>अभ्यासक्रमनिहाय उत्तरपत्रिका लिफाफ्यांचा तक्ता</span></div></div>
+     <div class="form"><b>C1</b><div><strong>सिल्ड लिफाफा स्लिप</strong><span>लिफाफ्यावर चिकटवायच्या २ प्रती</span></div></div>
+     <div class="form"><b>C2</b><div><strong>बंडल स्लिप</strong><span>Valuation, University आणि College प्रत</span></div></div>
+    </div>
+   </section>
+
+   <section class="panel glass">
+    <h2>कसे वापरावे</h2>
+    <ol class="st">
+     <li><span>सुरू करा दाबा आणि पिवळ्या बॉक्समध्ये माहिती भरा. बाकी फॉरमॅट फिक्स आहे.</span></li>
+     <li><span>केंद्र आणि परीक्षा एकदा निवडा, ती तिन्ही फॉर्म्समध्ये आपोआप येते.</span></li>
+     <li><span>अभ्यासक्रमाच्या बॉक्सवर क्लिक करा, तो भरतो. काढण्यासाठी × दाबा.</span></li>
+     <li><span>Preview मध्ये तपासा, मग Print दाबा.</span></li>
+    </ol>
+   </section>
+
+   <section class="panel glass">
+    <h2>खास सोयी</h2>
+    <ul class="ft">
+     <li>बदललेली माहिती <span class="chip">हिरव्या</span> रंगात दिसते. प्रिंटमध्ये हवी असल्यास वरचे बटण ON करा.</li>
+     <li>लिफाफ्यांची बेरीज आणि गैरहजर विद्यार्थी आपोआप मोजले जातात.</li>
+     <li>माहिती कुठेही अपलोड होत नाही, फक्त तुमच्या ब्राउझरमध्ये राहते.</li>
+    </ul>
+    <div class="pset" aria-label="Print settings"><span>A4</span><span>Margins: None</span><span>Scale: 100%</span><span>Background graphics: ON</span></div>
+   </section>
+  </div>
+
+  <footer class="credit glass">
+   <div class="who"><div class="mono">OK</div><div><strong>Created by: Om Kaware</strong><small>Version 1.0 • December 2026</small></div></div>
+   <div class="ln2">Contact: <a href="tel:+919359689369">9359689369</a><br>E-mail: <a href="mailto:supervisioncorepro@gmail.com">supervisioncorepro@gmail.com</a></div>
+   <small>© 2026 Om Kaware. All rights reserved. परवानगीशिवाय कॉपी, विक्री किंवा पुनर्वितरण करू नये.<br>हे एक सहाय्यक साधन आहे; विद्यापीठाचे अधिकृत प्रकाशन नाही.</small>
+  </footer>
+ </div>
+</main>
+<div id="doc" hidden></div>
+<script src="script.js"></script>
+</body>
+</html>
